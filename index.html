@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Artika Arif Sofiana</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">Artika<span>.dev</span></a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#home" class="nav-link active">Beranda</a>
+        <a href="#about" class="nav-link">Tentang</a>
+        <a href="#projects" class="nav-link">Proyek</a>
+        <a href="#contact" class="nav-link">Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Ganti Tema">🌙</button>
+        <button id="hamburger" class="hamburger" aria-label="Buka Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge">👋 Halo, Selamat Datang</span>
+        <h1>Saya <span class="highlight">Artika Arif</span>, Frontend Web Developer</h1>
+        <p>Membangun antarmuka website yang responsif, cepat, dan ramah pengguna menggunakan HTML, CSS, dan JavaScript modern.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+          <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="code-card">
+          <div class="card-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <pre><code>const developer = {
+  nama: "Artika Arif",
+  fokus: "Web Slicing & UI",
+  keahlian: ["HTML5", "Plain CSS", "JS DOM"],
+  status: "Siap Berkolaborasi 🚀"
+};</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT & SKILLS -->
+  <section id="about" class="section bg-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Tentang & Keahlian</h2>
+        <p>Fokus pada struktur kode yang rapi dan desain yang adaptif di semua ukuran layar.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">🎨</div>
+          <h3>Responsive Slicing</h3>
+          <p>Mengubah desain UI menjadi kode HTML & CSS murni yang presisi di mobile, tablet, dan desktop.</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">⚡</div>
+          <h3>Interaktivitas DOM</h3>
+          <p>Membuat halaman lebih hidup dengan manipulasi JavaScript DOM tanpa bergantung pada library berat.</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">📱</div>
+          <h3>Mobile-First Design</h3>
+          <p>Memastikan pengalaman pengguna tetap optimal dan nyaman diakses dari perangkat smartphone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Proyek Pilihan</h2>
+        <p>Gunakan tombol kategori di bawah untuk menyaring daftar proyek secara dinamis.</p>
+      </div>
+
+      <div class="filter-buttons" id="filter-container">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="landing">Landing Page</button>
+        <button class="filter-btn" data-filter="dashboard">Dashboard UI</button>
+        <button class="filter-btn" data-filter="app">Web App</button>
+      </div>
+
+      <div class="projects-grid" id="projects-grid"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="section bg-alt">
+    <div class="container contact-wrapper">
+      <div class="section-header">
+        <h2>Mari Berdiskusi</h2>
+        <p>Kirim pesan untuk kolaborasi proyek atau sekadar menyapa.</p>
+      </div>
+      <form id="contact-form" class="contact-form">
+        <div class="form-group">
+          <label for="name">Nama Lengkap</label>
+          <input type="text" id="name" placeholder="Masukkan nama Anda" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="nama@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Pesan</label>
+          <textarea id="message" rows="4" placeholder="Tulis pesan Anda di sini..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary full-width">Kirim Pesan</button>
+        <p id="form-feedback" class="feedback-msg"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Artika.dev — Dibuat dengan HTML, Plain CSS & JavaScript DOM.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
